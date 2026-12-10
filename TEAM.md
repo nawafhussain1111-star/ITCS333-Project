@@ -5,8 +5,8 @@
 |---|---|---|
 | 20XXXXXX |  | m1_auth |
 | 20XXXXXX |  | m2_catalog |
-| 202403489 | Nawaf Husain | m3_cart |
-| 202403489 | Nawaf Husain | m4_orders |
+| 202403489 | Nawaf Husain | m3_cart (main module) |
+| 202403489 | Nawaf Husain | m4_orders (optional, extra) |
 | 20XXXXXX |  | m5_admin |
 
 ## Weekly contribution log (optional)
